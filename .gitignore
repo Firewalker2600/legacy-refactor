@@ -1,0 +1,8 @@
+/vendor/
+/.phpunit.cache/
+/.phpstan/
+/.idea/
+/data/customers.json
+/data/orders.json
+/data/emails.log
+.DS_Store

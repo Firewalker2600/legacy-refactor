@@ -1,0 +1,6 @@
+[
+    { "sku": "SOAP-LAVENDER", "price": 8900 },
+    { "sku": "SOAP-HONEY", "price": 9500 },
+    { "sku": "BALM-SHEA", "price": 12900 },
+    { "sku": "SALT-BATH", "price": 14900 }
+]

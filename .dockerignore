@@ -1,0 +1,11 @@
+.git
+.gitignore
+vendor
+.phpunit.cache
+.phpstan
+data/customers.json
+data/orders.json
+data/emails.log
+Dockerfile
+docker-compose.yml
+*.md
